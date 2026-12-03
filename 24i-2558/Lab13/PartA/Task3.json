@@ -1,0 +1,30 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Task 3: Daily PM2.5 trend with 75 alert limit line and tooltips",
+  "width": 650,
+  "height": 300,
+  "data": {
+    "url": "https://raw.githubusercontent.com/NaumanRafay/DAV-Fall26-Section5A/refs/heads/main/24i-2558/Lab13/air_quality.csv"
+  },
+  "transform": [{"filter": "isValid(datum.pm25)"}],
+  "layer": [
+    {
+      "mark": {"type": "line", "point": true},
+      "encoding": {
+        "x": {"field": "date", "type": "temporal", "title": "Date"},
+        "y": {"field": "pm25", "type": "quantitative", "title": "PM2.5 Level"},
+        "color": {"field": "station", "type": "nominal", "title": "Station"},
+        "tooltip": [
+          {"field": "date", "type": "temporal", "title": "Date"},
+          {"field": "station", "type": "nominal", "title": "Station"},
+          {"field": "pm25", "type": "quantitative", "title": "PM2.5"}
+        ]
+      }
+    },
+    {
+      "mark": {"type": "rule", "color": "red", "strokeDash": [6, 4], "size": 2},
+      "encoding": {"y": {"datum": 75}}
+    }
+  ],
+  "config": {}
+}

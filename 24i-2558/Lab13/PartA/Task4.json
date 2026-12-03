@@ -1,0 +1,49 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Task 4: Monthly average PM2.5 grouped by station",
+  "width": 160,
+  "height": 280,
+  "data": {
+    "url": "https://raw.githubusercontent.com/NaumanRafay/DAV-Fall26-Section5A/refs/heads/main/24i-2558/Lab13/air_quality.csv"
+  },
+  "transform": [{"filter": "isValid(datum.pm25)"}],
+  "mark": "bar",
+  "encoding": {
+    "column": {
+      "timeUnit": "month",
+      "field": "date",
+      "type": "ordinal",
+      "title": "Month"
+    },
+    "x": {
+      "field": "station",
+      "type": "nominal",
+      "title": null,
+      "axis": {"labels": false, "ticks": false}
+    },
+    "y": {
+      "aggregate": "mean",
+      "field": "pm25",
+      "type": "quantitative",
+      "title": "Monthly Average PM2.5"
+    },
+    "color": {"field": "station", "type": "nominal", "title": "Station"},
+    "tooltip": [
+      {
+        "timeUnit": "month",
+        "field": "date",
+        "type": "ordinal",
+        "title": "Month"
+      },
+      {"field": "station", "type": "nominal", "title": "Station"},
+      {
+        "aggregate": "mean",
+        "field": "pm25",
+        "type": "quantitative",
+        "format": ".2f",
+        "title": "Mean PM2.5"
+      }
+    ]
+  },
+  "config": {}
+}

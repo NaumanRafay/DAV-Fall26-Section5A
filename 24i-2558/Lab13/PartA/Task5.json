@@ -1,0 +1,33 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Task 5: Scatter plot of wind speed vs PM2.5 colored by station",
+  "width": 550,
+  "height": 320,
+  "data": {
+    "url": "https://raw.githubusercontent.com/NaumanRafay/DAV-Fall26-Section5A/refs/heads/main/24i-2558/Lab13/air_quality.csv"
+  },
+  "transform": [
+    {"filter": "isValid(datum.pm25) && isValid(datum.wind_speed_kmh)"}
+  ],
+  "mark": {"type": "point", "filled": true, "size": 65, "opacity": 0.8},
+  "encoding": {
+    "x": {
+      "field": "wind_speed_kmh",
+      "type": "quantitative",
+      "title": "Wind Speed (km/h)"
+    },
+    "y": {"field": "pm25", "type": "quantitative", "title": "PM2.5 Level"},
+    "color": {"field": "station", "type": "nominal", "title": "Station"},
+    "tooltip": [
+      {"field": "date", "type": "temporal", "title": "Date"},
+      {"field": "station", "type": "nominal", "title": "Station"},
+      {
+        "field": "wind_speed_kmh",
+        "type": "quantitative",
+        "title": "Wind Speed (km/h)"
+      },
+      {"field": "pm25", "type": "quantitative", "title": "PM2.5"}
+    ]
+  },
+  "config": {}
+}

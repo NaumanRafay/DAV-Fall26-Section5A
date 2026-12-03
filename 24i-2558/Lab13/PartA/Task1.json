@@ -1,0 +1,14 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Task 1: Filter valid PM2.5 rows to audit data in Data Viewer",
+  "data": {
+    "url": "https://raw.githubusercontent.com/NaumanRafay/DAV-Fall26-Section5A/refs/heads/main/24i-2558/Lab13/air_quality.csv"
+  },
+  "transform": [{"filter": "isValid(datum.pm25)"}],
+  "mark": "point",
+  "encoding": {
+    "x": {"field": "date", "type": "temporal"},
+    "y": {"field": "pm25", "type": "quantitative"}
+  },
+  "config": {}
+}

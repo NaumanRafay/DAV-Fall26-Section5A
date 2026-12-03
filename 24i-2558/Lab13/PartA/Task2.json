@@ -1,0 +1,37 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Task 2: Average PM2.5 by station sorted descending",
+  "width": 400,
+  "height": 250,
+  "data": {
+    "url": "https://raw.githubusercontent.com/NaumanRafay/DAV-Fall26-Section5A/refs/heads/main/24i-2558/Lab13/air_quality.csv"
+  },
+  "transform": [{"filter": "isValid(datum.pm25)"}],
+  "mark": "bar",
+  "encoding": {
+    "x": {
+      "field": "station",
+      "type": "nominal",
+      "sort": "-y",
+      "title": "Monitoring Station"
+    },
+    "y": {
+      "aggregate": "mean",
+      "field": "pm25",
+      "type": "quantitative",
+      "title": "Average PM2.5"
+    },
+    "color": {"field": "station", "type": "nominal", "legend": null},
+    "tooltip": [
+      {"field": "station", "type": "nominal", "title": "Station"},
+      {
+        "aggregate": "mean",
+        "field": "pm25",
+        "type": "quantitative",
+        "format": ".2f",
+        "title": "Average PM2.5"
+      }
+    ]
+  },
+  "config": {}
+}
