@@ -1,0 +1,134 @@
+{
+ "S": {
+  "overload_vs_outage": [
+   0.9180973824936673,
+   9.999000099990002e-05,
+   [
+    0.8375651095202851,
+    0.9511235920608024
+   ]
+  ],
+  "loading_vs_all_unplanned": [
+   0.7198273848155307,
+   9.999000099990002e-05,
+   [
+    0.5071883390336657,
+    0.8503152957783289
+   ]
+  ],
+  "loss_vs_nonpay": [
+   0.8746716697936211,
+   9.999000099990002e-05,
+   [
+    0.7588331874230262,
+    0.9285067265349725
+   ]
+  ],
+  "within_region": {
+   "Central": {
+    "loss_nonpay": 0.8545454545454544,
+    "load_overload": 0.9272727272727272
+   },
+   "Industrial": {
+    "loss_nonpay": 0.6121212121212121,
+    "load_overload": 0.8571468165888911
+   },
+   "Rural": {
+    "loss_nonpay": 0.8060606060606059,
+    "load_overload": 0.8787878787878788
+   },
+   "Suburban": {
+    "loss_nonpay": 0.8909090909090909,
+    "load_overload": 0.7333333333333332
+   }
+  },
+  "cause_share": {
+   "Cable damage": 0.125,
+   "Line fault": 0.142,
+   "Overload": 0.282,
+   "Planned maintenance": 0.155,
+   "Storm": 0.137,
+   "Transformer fault": 0.159
+  },
+  "kruskal_loss": 0.0003840853982953744,
+  "spread": {
+   "Central": {
+    "loss_mean": 0.182,
+    "loss_min": 0.124,
+    "loss_max": 0.352,
+    "coll_mean": 0.85,
+    "coll_min": 0.739,
+    "coll_max": 0.951
+   },
+   "Industrial": {
+    "loss_mean": 0.102,
+    "loss_min": 0.049,
+    "loss_max": 0.151,
+    "coll_mean": 0.926,
+    "coll_min": 0.86,
+    "coll_max": 0.98
+   },
+   "Rural": {
+    "loss_mean": 0.272,
+    "loss_min": 0.129,
+    "loss_max": 0.338,
+    "coll_mean": 0.82,
+    "coll_min": 0.746,
+    "coll_max": 0.925
+   },
+   "Suburban": {
+    "loss_mean": 0.209,
+    "loss_min": 0.088,
+    "loss_max": 0.323,
+    "coll_mean": 0.845,
+    "coll_min": 0.69,
+    "coll_max": 0.948
+   }
+  },
+  "rural_trend_pp_mean": 6.062170718733404,
+  "other_trend_pp_mean": -0.016848496409930986,
+  "rural_trend_p": 3.01793408604098e-06
+ },
+ "rob": {
+  "uniform_tariff": {
+   "overlap": 9,
+   "size": 9
+  },
+  "rel_share_8pct": {
+   "overlap": 9,
+   "size": 9
+  },
+  "rel_share_16pct": {
+   "overlap": 9,
+   "size": 12
+  },
+  "top25_eligible": {
+   "overlap": 9,
+   "size": 9
+  },
+  "canal_oct_excluded": {
+   "overlap": 9,
+   "size": 9,
+   "canal_selected_before": false,
+   "canal_selected_after": false
+  }
+ },
+ "mc": {
+  "p5": 71.71091222084263,
+  "p50": 88.34057363684484,
+  "p95": 104.98123770485455,
+  "p_payback_le_2y": 1.0,
+  "p_payback_le_3y": 1.0
+ },
+ "sel": [
+  "F02",
+  "F03",
+  "F15",
+  "F29",
+  "F30",
+  "F35",
+  "F36",
+  "F39",
+  "F40"
+ ]
+}

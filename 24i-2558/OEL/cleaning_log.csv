@@ -1,0 +1,28 @@
+file,issue,action,records_affected,justification
+field_notes,Court Road -> Heritage (F07) and Valley -> New Valley (F28) renamed from July,Mapped both names to one feeder_id,2,Field notes confirm renaming; treating them as new feeders would split their history
+energy_records,"Inconsistent feeder names (case, spacing, hyphen, Fdr, missing suffix)",Standardised to feeder_id,33,Cannot join files on raw names
+billing_records,"Inconsistent feeder names (case, spacing, hyphen, Fdr, missing suffix)",Standardised to feeder_id,84,Cannot join files on raw names
+outage_logs,"Inconsistent feeder names (case, spacing, hyphen, Fdr, missing suffix)",Standardised to feeder_id,108,Cannot join files on raw names
+energy_records,"Duplicate rows (same feeder, period/event, values)","Dropped repeats, kept first",12,Double entry would inflate totals
+billing_records,"Duplicate rows (same feeder, period/event, values)","Dropped repeats, kept first",25,Double entry would inflate totals
+outage_logs,"Duplicate rows (same feeder, period/event, values)","Dropped repeats, kept first",60,Double entry would inflate totals
+feeder_register,Capacity in mixed kVA/MVA,Converted to kVA,6,Loading ratio needs one unit
+energy_records,Energy in MWh,Converted to kWh (x1000),35,Mixed units
+energy_records,Peak load in MW,Converted to kW (x1000),18,Mixed units
+energy_records,Negative energy_supplied,Sign corrected (abs value),2,"Magnitude gives billed/supplied=0.70-0.72, in the normal range; a sign slip, not a real value"
+energy_records,Missing energy_supplied,Left blank; month excluded from loss metrics (no imputation),5,Imputing supply would invent the loss figure we are trying to measure
+energy_records,Missing energy_billed,Left blank; month excluded from loss metrics,1,Same reason
+energy_records,Missing peak_load,Left blank; loading uses remaining months,4,"Loading uses 12-month max, robust to one missing month"
+energy_records,Billed energy > supplied energy (impossible: negative loss),"ERROR: loss excluded for that month, record kept",5,Cannot bill energy never supplied; meter or entry fault
+energy_records,Statistical outliers in supply (robust z>3.5 vs own feeder),Flagged only; kept,0,Unusual is not wrong; see field notes
+energy_records,"Partial-month supply after meter replacement (Dry Port, May)",ERROR for loss: excluded from loss metrics,1,"Supply understated, so loss would look falsely low"
+energy_records,"Hand-entered (Lakeside Aug), unchecked high reading (Canal Oct), plant shutdown (Cement Aug)","WARNING: kept, flagged",3,Plausible values; using medians/12-month totals limits their effect
+billing_records,"Tariff labels inconsistent (Dom., DOMESTIC, ...)",Standardised to 4 categories,20,Grouping by tariff
+billing_records,Repeated feeder-month-tariff keys after exact de-dup,None found,0,Checked
+billing_records,Missing amount_paid,Left blank; row excluded from collection rate (billed also excluded),18,Treating missing as zero would fabricate non-payment
+outage_logs,Mixed date formats (DD/MM/YYYY and ISO),Parsed both explicitly as day-first,182,Days >12 (e.g. 29/05) prove DD/MM; month-first would mis-date outages
+outage_logs,Restoration earlier than start (negative duration),Swapped the two timestamps,25,"Absolute gaps are 0.4-3.6 h, same as normal outages: entry order mistake"
+outage_logs,"Cause labels inconsistent (case, trailing spaces)",Standardised to 6 causes,101,Grouping by cause
+outage_logs,Missing restoration time,Duration imputed with median for that cause; flagged,20,"Dropping would hide events; <2% of outages, effect on feeder totals is small"
+outage_logs,Same feeder & start time twice with different ids,None found,0,Checked
+combined,Feeder-months with no energy record at all after de-dup,Kept as blank rows in the 40x12 grid,0,Grid makes gaps visible

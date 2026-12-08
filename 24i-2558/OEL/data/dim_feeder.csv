@@ -1,0 +1,41 @@
+feeder_id,feeder_name,region,consumer_types,consumer_count,transformer_capacity,capacity_kva
+F01,Clocktower Feeder,Central,Domestic / Commercial,1043,500 kVA,500.0
+F02,Library Feeder,Central,Domestic / Commercial,2632,1575 kVA,1575.0
+F03,Museum Feeder,Central,Domestic / Commercial,1921,1.575 MVA,1575.0
+F04,Old Bazaar Feeder,Central,Domestic / Commercial,805,600 kVA,600.0
+F05,City Park Feeder,Central,Domestic / Commercial,2468,2225 kVA,2225.0
+F06,Station Feeder,Central,Domestic / Commercial,2703,1425 kVA,1425.0
+F07,Court Road Feeder,Central,Domestic / Commercial,2106,1100 kVA,1100.0
+F08,Fountain Feeder,Central,Domestic / Commercial,2595,2125 kVA,2125.0
+F09,Stadium Feeder,Central,Domestic / Commercial,2536,1800 kVA,1800.0
+F10,Garden Feeder,Central,Domestic / Commercial,1820,1.225 MVA,1225.0
+F11,Foundry Feeder,Industrial,Industrial / Commercial / Domestic,693,2025 kVA,2025.0
+F12,Textile Feeder,Industrial,Industrial / Commercial / Domestic,495,1250 kVA,1250.0
+F13,Cement Feeder,Industrial,Industrial / Commercial / Domestic,642,1775 kVA,1775.0
+F14,Warehouse Feeder,Industrial,Industrial / Commercial / Domestic,568,1150 kVA,1150.0
+F15,Dry Port Feeder,Industrial,Industrial / Commercial / Domestic,685,1725 kVA,1725.0
+F16,Steel Yard Feeder,Industrial,Industrial / Commercial / Domestic,529,900 kVA,900.0
+F17,Packaging Feeder,Industrial,Industrial / Commercial / Domestic,530,1.7 MVA,1700.0
+F18,Chemical Feeder,Industrial,Industrial / Commercial / Domestic,400,1625 kVA,1625.0
+F19,Assembly Feeder,Industrial,Industrial / Commercial / Domestic,555,2300 kVA,2300.0
+F20,Cold Store Feeder,Industrial,Industrial / Commercial / Domestic,604,1300 kVA,1300.0
+F21,Hillview Feeder,Suburban,Domestic / Commercial,2454,1625 kVA,1625.0
+F22,Lakeside Feeder,Suburban,Domestic / Commercial,2462,1075 kVA,1075.0
+F23,Greenfield Feeder,Suburban,Domestic / Commercial,1855,925 kVA,925.0
+F24,Sunrise Feeder,Suburban,Domestic / Commercial,2725,1.4 MVA,1400.0
+F25,Maple Feeder,Suburban,Domestic / Commercial,997,575 kVA,575.0
+F26,Orchard Feeder,Suburban,Domestic / Commercial,1919,1325 kVA,1325.0
+F27,Riverside Feeder,Suburban,Domestic / Commercial,1307,600 kVA,600.0
+F28,Valley Feeder,Suburban,Domestic / Commercial,1531,775 kVA,775.0
+F29,Meadow Feeder,Suburban,Domestic / Commercial,2375,1900 kVA,1900.0
+F30,Pinewood Feeder,Suburban,Domestic / Commercial,1768,1000 kVA,1000.0
+F31,Canal Feeder,Rural,Domestic / Agricultural,1833,0.925 MVA,925.0
+F32,Windmill Feeder,Rural,Domestic / Agricultural,2000,1000 kVA,1000.0
+F33,Harvest Feeder,Rural,Domestic / Agricultural,1865,2000 kVA,2000.0
+F34,Tubewell Feeder,Rural,Domestic / Agricultural,2507,1300 kVA,1300.0
+F35,Brick Kiln Feeder,Rural,Domestic / Agricultural,852,325 kVA,325.0
+F36,Well Side Feeder,Rural,Domestic / Agricultural,1819,1250 kVA,1250.0
+F37,Pasture Feeder,Rural,Domestic / Agricultural,1115,950 kVA,950.0
+F38,Barrage Feeder,Rural,Domestic / Agricultural,2255,1.425 MVA,1425.0
+F39,Stonebridge Feeder,Rural,Domestic / Agricultural,2687,1200 kVA,1200.0
+F40,Mango Grove Feeder,Rural,Domestic / Agricultural,2112,950 kVA,950.0
